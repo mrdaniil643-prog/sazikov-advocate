@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ярослав Сазиков, адвокат по уголовным делам</title>
-<meta name="description" content="Ярослав Сазиков, адвокат по уголовным делам. Защита подозреваемых и обвиняемых, помощь потерпевшим и свидетелям. Телефон +7 909 854-88-61.">
+<meta name="description" content="Ярослав Сазиков, адвокат по уголовным делам. Защита подозреваемых и обвиняемых, помощь потерпевшим и свидетелям. Телефон +7 909 854-88-61, Telegram и WhatsApp.">
 <meta name="theme-color" content="#F1F2EF">
 <meta property="og:title" content="Ярослав Сазиков, адвокат по уголовным делам">
 <meta property="og:description" content="Защита по уголовным делам с первого допроса. Первая консультация по телефону бесплатная.">
@@ -21,6 +21,15 @@
 <link rel="preload" href="https://cdn.jsdelivr.net/gh/mrdaniil643-prog/treaple@28401f45bd98ce14520e964d3ef00b4adc216626/docs/assets/fonts/eb-garamond-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="https://cdn.jsdelivr.net/gh/mrdaniil643-prog/treaple@28401f45bd98ce14520e964d3ef00b4adc216626/docs/assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/mrdaniil643-prog/treaple@28401f45bd98ce14520e964d3ef00b4adc216626/docs/assets/css/styles.css">
+<style>
+.contact-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin-top:var(--space-5);max-width:31rem}
+.contact-actions .call{grid-column:1/-1;justify-content:center;width:100%;margin-top:0;animation:none}
+.messenger{display:flex;align-items:center;justify-content:center;gap:.6rem;min-height:54px;padding:.8rem 1rem;border:1px solid var(--line);border-radius:var(--radius);background:transparent;color:var(--ink);text-decoration:none;font-size:var(--t-sm);font-weight:600;transition:border-color var(--dur-1) var(--ease),color var(--dur-1) var(--ease),transform var(--dur-1) var(--ease)}
+.messenger svg{width:20px;height:20px;flex:none}
+.messenger:hover{border-color:var(--seal);color:var(--seal);transform:translateY(-2px)}
+.messenger:active{transform:none}
+@media (max-width:380px){.contact-actions{grid-template-columns:1fr}.contact-actions .call{grid-column:auto}}
+</style>
 <link rel="icon" href="https://cdn.jsdelivr.net/gh/mrdaniil643-prog/treaple@28401f45bd98ce14520e964d3ef00b4adc216626/docs/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/mrdaniil643-prog/treaple@28401f45bd98ce14520e964d3ef00b4adc216626/docs/assets/img/apple-touch-icon.png">
 </head>
@@ -53,12 +62,30 @@
         <p class="card__lead">Защищаю подозреваемых и обвиняемых с первого допроса, представляю
           потерпевших и свидетелей.</p>
 
-        <a class="call" href="tel:+79098548861" aria-label="Позвонить адвокату Ярославу Сазикову">
-          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
-            <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A15 15 0 0 1 4 5a1 1 0 0 1 1-1Z"/>
-          </svg>
-          <span>+7 909 854-88-61</span>
-        </a>
+        <div class="contact-actions" aria-label="Способы связи">
+          <a class="call" href="tel:+79098548861" aria-label="Позвонить адвокату Ярославу Сазикову">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A15 15 0 0 1 4 5a1 1 0 0 1 1-1Z"/>
+            </svg>
+            <span>+7 909 854-88-61</span>
+          </a>
+
+          <a class="messenger" href="https://t.me/Advokat_Sazikov" target="_blank" rel="noopener noreferrer" aria-label="Написать адвокату Ярославу Сазикову в Telegram">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m21 3-7.5 18-4.2-7.2L3 10.5 21 3Z"/>
+              <path d="m9.3 13.8 4.6-4.7"/>
+            </svg>
+            <span>Telegram</span>
+          </a>
+
+          <a class="messenger" href="https://wa.me/79098548861" target="_blank" rel="noopener noreferrer" aria-label="Написать адвокату Ярославу Сазикову в WhatsApp">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3 20.5l1.4-4.8A8.5 8.5 0 1 1 20.5 11.6Z"/>
+              <path d="M8.2 8.1c.2-.4.5-.5.8-.4l.5.1.7 1.7c.1.3.1.5-.1.7l-.5.6c.6 1.2 1.5 2 2.7 2.6l.6-.6c.2-.2.4-.2.7-.1l1.7.8.1.5c.1.3 0 .6-.4.8-.5.3-1.2.5-1.8.3-1.1-.3-2.6-1.1-4-2.4-1.3-1.2-2.1-2.7-2.4-3.8-.2-.7 0-1.4.4-1.8Z"/>
+            </svg>
+            <span>WhatsApp</span>
+          </a>
+        </div>
 
         <p class="card__note">Первая консультация по телефону бесплатная. Всё, что вы расскажете,
           остаётся адвокатской тайной.</p>
